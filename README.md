@@ -43,6 +43,10 @@ Analyzed sales and financial performance to deliver actionable insights for stra
 2. BI 360 project - PowerBI , SQL
 
 Developed an enterprise-grade Power BI dashboard for AtliQ Hardware that consolidated millions of rows across Finance, Sales, Marketing, Supply Chain, and Executive views into a unified Snowflake data model. Utilizing advanced DAX measures, it introduced key performance metrics like Forecast Accuracy to optimize global inventory and mitigate stockout risks.
+
+______________________________________________________________________________________________________________
+
+"Feel free to explore my repositories, and don't hesitate to reach out if you'd like to collaborate or chat! Always open to new opportunities and connections!" 😊
    
 
 
